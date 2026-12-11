@@ -5,7 +5,7 @@
 body {
   font-family: "Nunito", sans-serif;
   margin: 0;
-  cursor: url('./images/cat-claw.png') 16 16, auto;
+  cursor: url('./images/cat-claw-small.png') 24 24, auto;
 }
 
 h1,
@@ -208,7 +208,7 @@ a {
 }
 
 a:hover {
-  cursor: url("./images/cat-claw.png") 16 16, auto;
+  cursor: url("./images/cat-claw-small.png") 24, 24, auto;
 }
 
 .footer a {
