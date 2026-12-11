@@ -3,11 +3,16 @@
 }
 
 body {
-  font-family: "Roboto", sans-serif;
+  font-family: "Nunito", sans-serif;
   margin: 0;
   cursor: url('./images/cat-claw.png') 16 16, auto;
-  
 }
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Fredoka", sans-serif;}
 
 .header {
   background-color: #1F2937;
@@ -22,7 +27,8 @@ body {
 .nav {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: space-between;
+  padding: 20px 0;
 }
 
 .logo {
@@ -53,6 +59,7 @@ body {
   gap: 40px;
   background-color: #1F2937;
   color:#F9FAF8;
+  border-bottom: 3px solid #D9A52E;
 }
 
 .hero-text {
@@ -94,6 +101,8 @@ body {
 }
 
 .section-heading {
+  font-family: "Fredoka", sans-serif;
+  color: #C58B1B;
   text-align: start;
   margin-bottom: 40px;
 }
@@ -109,7 +118,9 @@ body {
   flex: 1 1 280px;
   min-width: 0;
   padding: 20px;
-  background-color: #F1F5F9;
+  background-color: #FFF0C2;
+  color: #1F2937;
+  border: 1px solid #E8C76A;
   border-radius: 10px;
 }
 .benefit-card img { 
@@ -135,7 +146,7 @@ input {
 .footer-container {
   background-color:#1F2937;
   color: #F9FAF8;
-  padding: 50px 20px;
+  padding: 50px 20px 80px;
 }
 
 .footer-content {
@@ -147,6 +158,7 @@ input {
 .footer-text {
   margin-bottom: 10px;
   font-size: 28px;
+  text-align: left;
 }
 
 .footer-text p {
@@ -156,17 +168,30 @@ input {
 
 .reservation {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
+  flex-direction: row;
+  justify-content: flex-start;
   align-items: center;
   gap: 12px;
   margin-top: 25px;
+  margin-bottom: 20px;
 }
 
 .reservation input,
 .reservation button {
   font-size: 100%;
 }
+
+.reservation button {
+  padding: 12px 20px;
+  background-color: #D9A52E;
+  color: #1F2937;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+}
+
 .reservation input {
   padding: 12px;
   border: none;
@@ -193,21 +218,23 @@ a:hover {
 
 .footer {
   background-color: #E5E7EB;
+  border-top: 3px solid #D9A52E;
 }
 
 .footer-inner {
-  flex-direction: column;
-  gap: 15px;  
+  max-width: 1000px;
   margin: 0 auto;
-  padding: 20px 0;
+  padding: 20px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 30px;
 }
 
 .footer-inner ul {
-  list-style: none;
   display: flex;
+  align-items: center;
+  list-style: none;
   gap: 25px;
   margin: 0;
   padding: 0;
@@ -216,5 +243,10 @@ a:hover {
 .footer-inner a {
   color: #1F2937;
   text-decoration: none;
-  font-size: 18px;
+  font-size: 16px;
+  font-family: "Nunito", sans-serif;
+}
+
+.footer a:hover {
+  color: #c588B1B;
 }
