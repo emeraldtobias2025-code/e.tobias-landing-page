@@ -3,14 +3,15 @@
 }
 
 body {
-  font-family: "Roboto"; sans-seriff;
+  font-family: "Roboto", sans-serif;
   margin: 0;
+  cursor: url('./images/cat-claw.png') 16 16, auto;
+  
 }
 
 .header {
   background-color: #1F2937;
   color:#F9FAF8;
-  padding: 20px;
 }
 
 .header-container {
@@ -59,14 +60,14 @@ body {
 }
 
 .hero-text h4 {
-  font-size: 6x;
+  font-size: 16x;
   margin-bottom: 10px;
 }
 
 .hero-text h1 {
   font-size: 40px;
   font-weight: 900;
-  margi-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .hero-text p {
@@ -84,12 +85,11 @@ body {
   
 }
 
-/*this will be the beginning of the content*/
-
+/* this is the general style for content sections */
 .content {
   max-width: 1000px;
   margin: 0 auto;
-  padding: 70px 20px;
+  padding: 70px 0px;
    
 }
 
@@ -100,12 +100,14 @@ body {
 
 .benefits {
   display: flex;
-  gap: 30px;
+  gap: 24px;
   flex-wrap: wrap;
+  
 }
 
 .benefit-card {
-  flex: 1 1 250px;
+  flex: 1 1 280px;
+  min-width: 0;
   padding: 20px;
   background-color: #F1F5F9;
   border-radius: 10px;
@@ -118,4 +120,101 @@ body {
   
 }
 
+.content-section {
+  margin-bottom: 50px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid #D1D5DB;
+}
 
+input {
+  margin: 10px;
+}
+
+/* reservation section */
+
+.footer-container {
+  background-color:#1F2937;
+  color: #F9FAF8;
+  padding: 50px 20px;
+}
+
+.footer-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-text {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.footer-text p {
+  font-size: 18px;
+  color:#E5E7EB;
+}
+
+.reservation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.reservation input,
+.reservation button {
+  font-size: 100%;
+}
+.reservation input {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+.reservation input[type="text"] {
+  width: 240px;
+}
+
+button,
+a {
+  cursor: pointer; 
+}
+
+a:hover {
+  cursor: url("./images/cat-claw.png") 16 16, auto;
+}
+
+.footer a {
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.footer {
+  background-color: #E5E7EB;
+}
+
+.footer-inner {
+  flex-direction: column;
+  gap: 15px;  
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-inner ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-inner a {
+  color: #1F2937;
+  text-decoration: none;
+  font-size: 18px;
+}
